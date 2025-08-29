@@ -97,7 +97,7 @@ class RouteEntry {
             // check wild card:
             if (this.path.endsWith("*")) {
                 if (pathSize == (thisPathSize - 1) && (path.endsWith("/"))) {
-                    // Hack for making wildcards work with trailing slash
+                    System.out.println("SATD ID: DESIGN");
                     pathList.add("");
                     pathList.add("");
                     pathSize += 2;

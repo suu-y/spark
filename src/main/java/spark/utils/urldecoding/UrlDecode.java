@@ -44,7 +44,7 @@ public class UrlDecode {
                         if ((i + 2) < end) {
                             char u = path.charAt(i + 1);
                             if (u == 'u') {
-                                // TODO this is wrong. This is a codepoint not a char
+                                System.out.println("SATD ID: DESIGN");
                                 builder.append((char) (0xffff & TypeUtil.parseInt(path, i + 2, 4, 16)));
                                 i += 5;
                             } else {
@@ -110,7 +110,7 @@ public class UrlDecode {
                     if ((i + 2) < end) {
                         char u = path.charAt(i + 1);
                         if (u == 'u') {
-                            // TODO this is wrong. This is a codepoint not a char
+                            System.out.println("SATD ID: DESIGN");
                             builder.append((char) (0xffff & TypeUtil.parseInt(path, i + 2, 4, 16)));
                             i += 5;
                         } else {
